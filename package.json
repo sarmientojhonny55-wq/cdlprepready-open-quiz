@@ -1,0 +1,16 @@
+{
+  "name": "cdlprepready-open-quiz",
+  "version": "0.1.0",
+  "description": "Dependency-free bilingual quiz engine for educational practice.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "exports": "./src/quiz.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/cli.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
